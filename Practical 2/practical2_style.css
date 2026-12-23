@@ -1,0 +1,20 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef6ff;
+  padding: 20px;
+}
+
+form {
+  background-color: white;
+  padding: 20px;
+  max-width: 400px;
+}
+
+input[type="text"], input[type="email"], input[type="tel"],
+input[type="date"], select {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  margin: 5px 0 15px;
+}

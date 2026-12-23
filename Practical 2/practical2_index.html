@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Tech Fest Registration</h1>
+  <p>Join our college Tech Fest with coding, quiz and robotics events.</p>
+
+  <form>
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone (10 digits):</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+
+    <label for="dob">Date of Birth:</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <label for="category">Event Category:</label>
+    <select id="category" name="category" required>
+      <option value="">-- Select --</option>
+      <option value="coding">Coding</option>
+      <option value="quiz">Quiz</option>
+      <option value="robotics">Robotics</option>
+    </select>
+
+    <p>
+      <input type="checkbox" id="terms" name="terms" required>
+      <label for="terms">I accept the terms and conditions</label>
+    </p>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>
