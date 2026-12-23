@@ -1,0 +1,41 @@
+body {
+  font-family: Verdana, sans-serif;
+  background-color: #f0f4f8;
+  text-align: center;
+}
+
+h1 {
+  color: navy;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+}
+
+.course {
+  background-color: white;
+  border: 2px solid navy;
+  margin: 10px;
+  padding: 20px;
+  width: 30%;
+}
+
+.course:hover {
+  background-color: lightyellow;
+}
+
+a:hover {
+  color: red;
+}
+
+/* For mobile screens */
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .course {
+    width: auto;
+  }
+}
